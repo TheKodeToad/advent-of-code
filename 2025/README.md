@@ -22,3 +22,7 @@ Oh, and it has to be built with a makefile (not any fancy new fangled thing like
 ## Day 4
 
 Let's ramp things up... only import "C" is allowed (my solution isn't great but I'm glad to have earned my stars)
+
+## Day 5
+
+Didn't finish this
