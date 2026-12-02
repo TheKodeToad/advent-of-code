@@ -10,7 +10,7 @@ var
 	res : longint = 1;
 
 begin
-	assign(input_file, 'day1-input.txt');
+	assign(input_file, 'input/day1.txt');
 	reset(input_file);
 	while not eof(input_file) do
 	begin
