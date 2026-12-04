@@ -9,3 +9,11 @@ I've wanted to use Pascal for a while. It's a bit messy though.
 ## Day 2
 
 Pascal again. Tasty sloppy code.
+
+## Day 3 
+
+C99 this time to make it easier. Wasn't sure how to approach the rotation so skipped part 2.
+
+## Day 4
+
+C99 again.
