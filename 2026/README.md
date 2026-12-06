@@ -17,3 +17,7 @@ C99 this time to make it easier. Wasn't sure how to approach the rotation so ski
 ## Day 4
 
 C99 again.
+
+## Day 5
+
+C99 again. I think my solution was a bit slow.
