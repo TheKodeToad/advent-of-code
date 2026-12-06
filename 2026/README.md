@@ -14,6 +14,8 @@ Pascal again. Tasty sloppy code.
 
 C99 this time to make it easier. Wasn't sure how to approach the rotation so skipped part 2.
 
+Edit: came back to this when I was stuck on Day 6. Got a tiny hint from somebody's blog. Still a nightmare and awful code.
+
 ## Day 4
 
 C99 again.
