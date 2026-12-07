@@ -23,3 +23,11 @@ C99 again.
 ## Day 5
 
 C99 again. I think my solution was a bit slow.
+
+## Day 6
+
+Unfinished
+
+## Day 7
+
+Part 1.. easy. Part 2... not.
